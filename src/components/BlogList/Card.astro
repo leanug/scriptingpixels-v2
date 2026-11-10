@@ -6,7 +6,8 @@ const backgroundClass = variant === "base-200" ? "bg-base-200 hover:bg-base-200"
 <article class={`group h-full rounded-3xl p-4 transition-colors duration-300 ${backgroundClass}`}>
   <a 
     class="group flex h-full flex-col rounded-xl"
-    href={`/blog/${slug}`}>
+    href={`/blog/${slug}`}
+    aria-label={`Read blog post: ${title}`}>
     <div class="overflow-hidden rounded-xl">
       <img
         src={`/media/blog/${slug}/${image}`}

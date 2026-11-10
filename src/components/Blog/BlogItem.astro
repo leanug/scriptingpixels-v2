@@ -9,7 +9,7 @@ const {
 } = Astro.props;
 ---
 
-<a href={`/blog/${slug}`} class="group w-full md:w-1/3 shrink-0 overflow-hidden rounded">
+<a href={`/blog/${slug}`} aria-label={`Read blog post: ${title}`} class="group w-full md:w-1/3 shrink-0 overflow-hidden rounded">
   <article class="flex flex-col sm:flex-row gap-4 md:items-center">
     <div class="w-full shrink-0 overflow-hidden rounded-xl sm:max-w-1/3">
       <Image

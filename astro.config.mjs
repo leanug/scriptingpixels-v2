@@ -6,7 +6,6 @@ import sitemap from '@astrojs/sitemap';
 import icon from "astro-icon";
 import mdx from '@astrojs/mdx';
 
-import partytown from '@astrojs/partytown';
 
 export default defineConfig({
   output: 'server',
@@ -25,7 +24,7 @@ export default defineConfig({
       ],
     ],
   },
-  integrations: [partytown(), icon(), sitemap(), mdx()],
+  integrations: [icon(), sitemap(), mdx()],
   fonts: [{
     provider: fontProviders.google(),
     name: 'Geist',

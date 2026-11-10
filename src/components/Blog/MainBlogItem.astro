@@ -11,7 +11,7 @@ const {
 } = Astro.props;
 ---
 
-<a href={`/blog/${slug}`} class="group w-full rounded">
+<a href={`/blog/${slug}`} aria-label={`Read blog post: ${title}`} class="group w-full rounded">
   <article class="pb-8">
     <div class="overflow-hidden rounded-2xl">
       <Image
