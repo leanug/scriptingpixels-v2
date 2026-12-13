@@ -15,10 +15,10 @@ interface Props {
 const { number, duration, icon: Icon, title, description, features, price } = Astro.props;
 ---
 
-<article class="flex h-full min-w-0 flex-col rounded-3xl bg-base-100 p-5 sm:p-6">
+<article class="flex h-full min-w-0 flex-col rounded-3xl bg-base-300 p-5 sm:p-6 border border-base-content/10">
   <div class="mb-5 flex items-center justify-between gap-3">
     <div class="flex items-center gap-2.5">
-      <HeroIcon name={Icon} class="size-5 text-base-content/70" aria-hidden="true" />
+      <HeroIcon name={Icon} class="size-5 text-sky-500" aria-hidden="true" />
       <span class="font-mono text-md tracking-tight">{title}</span>
     </div>
     <span class="badge h-auto border-0 bg-base-200 px-3.5 py-2 text-xs rounded-full text-base-content/70">
@@ -26,9 +26,9 @@ const { number, duration, icon: Icon, title, description, features, price } = As
     </span>
   </div>
 
-  <div class="mb-5">
-    <p class="mb-2 text-xs text-base-content/60">Starting at</p>
+  <div class="mb-5 flex items-baseline gap-2.5">
     <p class="text-3xl font-semibold tracking-tight text-base-content">{price}</p>
+    <p class="text-sm text-base-content/60">starting at</p>
   </div>
   <p class="min-h-12 text-md leading-relaxed text-base-content/65">{description}</p>
 
@@ -47,7 +47,7 @@ const { number, duration, icon: Icon, title, description, features, price } = As
     href="/contact"
     variant="dark"
     icon="heroicons:arrow-up-right"
-    class="h-11 min-h-11 w-full rounded-lg border-0 px-4 py-0"
+    class="w-full rounded-lg border-0"
   >
     Start Your Project
   </Button>

@@ -1,0 +1,57 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Button from "../../components/ui/Button.astro";
+import Eyebrow from "../../components/ui/Eyebrow.astro";
+import { Icon } from "astro-icon/components";
+
+const title = "Free Figma Layouts and Design Resources | Scripting Pixels";
+const description = "Browse free Figma layouts and practical design resources for your next website project.";
+---
+
+<Layout {title} {description}>
+  <section class="section">
+    <div class="container">
+      <header class="mx-auto mb-14 max-w-3xl text-center md:mb-20">
+        <Eyebrow
+          icon="heroicons:sparkles"
+          text="Free design resources"
+          variant="base-200"
+          class="mb-6"
+        />
+        <h1 class="mb-5 text-balance text-4xl font-semibold tracking-tight sm:text-5xl md:text-6xl">
+          Free Figma layouts to get your next idea moving.
+        </h1>
+        <p class="mx-auto max-w-2xl text-balance text-base leading-7 text-base-content/70 md:text-lg">
+          Explore ready-to-use layouts and useful design files. Make a copy, adapt the details, and use them as a starting point for your next project.
+        </p>
+      </header>
+
+      <section aria-labelledby="figma-layouts-heading" class="mx-auto max-w-5xl">
+        <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-base-content/50">The resource library</p>
+            <h2 id="figma-layouts-heading" class="text-2xl font-semibold tracking-tight sm:text-3xl">Figma layouts</h2>
+          </div>
+          <span class="rounded-full border border-base-300 bg-base-200/60 px-3 py-1.5 text-sm text-base-content/70">Free to use</span>
+        </div>
+
+        <div class="relative overflow-hidden rounded-2xl border border-base-300 bg-base-200/40 px-6 py-14 text-center sm:px-12 sm:py-20">
+          <div aria-hidden="true" class="pointer-events-none absolute -right-16 -top-24 size-72 rounded-full bg-info/10 blur-3xl"></div>
+          <div aria-hidden="true" class="pointer-events-none absolute -bottom-28 -left-16 size-72 rounded-full bg-orange-500/10 blur-3xl"></div>
+          <div class="relative mx-auto flex max-w-xl flex-col items-center">
+            <span class="mb-5 inline-flex size-14 items-center justify-center rounded-2xl border border-base-300 bg-base-100 text-base-content shadow-sm">
+              <Icon name="heroicons:squares-2x2" class="size-6" aria-hidden="true" />
+            </span>
+            <h3 class="mb-3 text-xl font-semibold tracking-tight sm:text-2xl">The first layouts are on the way</h3>
+            <p class="mb-7 text-base leading-7 text-base-content/70">
+              I’m putting together practical Figma files you can duplicate, customize, and use in your own work. Check back soon for the first release.
+            </p>
+            <Button href="/contact" variant="secondary" icon="heroicons:chat-bubble-left-right">
+              Suggest a layout
+            </Button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+</Layout>

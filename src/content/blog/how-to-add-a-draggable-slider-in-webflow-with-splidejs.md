@@ -12,17 +12,18 @@ category: {
 tags: ["Webflow", "Splide", "Slider"]
 published: true
 featured: true
-pinned: true
+pinned: false
 ---
 
 ![Slider image](/media/blog/how-to-add-a-draggable-slider-in-webflow-with-splidejs/009.webp)
 
-Webflow's native slider is fine. But if you've ever tried to make it truly draggable on desktop, fully customizable, and easy to control with your own buttons, you've hit a wall.
-That's where Splide.js comes in.
+Choosing a law firm is a decision built on trust. Before a potential client ever speaks with an attorney, your website has already made an impression. It can communicate experience and credibility, or leave visitors wondering whether they've found the right firm.
 
-In this tutorial I'll show you exactly how to set up a smooth, draggable slider in Webflow using Splide.js, with custom navigation buttons, responsive breakpoints, and no plugins required.
+A well-designed law firm website does more than look professional. It makes your services easy to understand, highlights your expertise, and gives potential clients a clear reason to get in touch.
 
-Let's get into it.
+To show what's possible, we've selected **10 of the best law firm website designs** and broken down what makes each one work. From strong visual identities and thoughtful layouts to clear navigation and effective calls to action, we'll look at the details worth borrowing for your own website.
+
+Whether you're considering a redesign or building a new website from scratch, these examples will give you plenty of ideas. And if you'd rather have a professional handle it, ScriptingPixels designs and develops custom law firm websites using **Webflow and modern web technologies**.
 
 ## Step 1: Set up your card structure in Webflow
 

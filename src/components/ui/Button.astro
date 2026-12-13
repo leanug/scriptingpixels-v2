@@ -36,8 +36,8 @@ const variantClasses = {
 
 const borderClasses = variant === "outline" ? "" : "border border-transparent";
 const sizeClasses = size === "sm"
-  ? Icon ? "rounded-lg pl-3.5 pr-4 py-2.5 text-xs" : "rounded-lg px-4 py-2.5 text-xs"
-  : Icon ? "rounded-xl pl-4.5 pr-5 py-3 text-sm" : "rounded-xl px-5 py-3 text-sm";
+  ? Icon ? "rounded-xl pl-3.5 pr-4 py-2.5 text-sm" : "rounded-xl px-5 py-2.5 text-sm"
+  : Icon ? "rounded-xl pl-4.5 pr-5 py-3.5 text-base" : "rounded-xl px-5 py-3.5 text-base";
 const classes = `btn group h-auto min-h-0 gap-3 ${sizeClasses} ${borderClasses} font-semibold capitalize tracking-normal shadow-none transition-colors duration-300 ease-in-out ${variantClasses} ${className}`;
 ---
 

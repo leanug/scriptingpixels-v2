@@ -2,9 +2,13 @@
 import { Icon } from "astro-icon/components";
 ---
 
-<a href="/" aria-label="Scripting Pixels home" class="text-lg font-semibold flex items-center w-fit justify-start gap-2">
-  <div class="flex items-center justify-center rounded-lg bg-base-content p-2.5">
-    <Icon name="heroicons:square-3-stack-3d" class="size-5 text-base-100" aria-hidden="true" />
-  </div>
-  scriptingpixels
+<a href="/" aria-label="Scripting Pixels home" class="inline-flex w-fit items-center gap-2.5">
+  <span class="flex size-13 shrink-0 items-center justify-center rounded-lg bg-orange-500">
+    <Icon name="heroicons:square-3-stack-3d" class="size-6 text-base-100" aria-hidden="true" />
+  </span>
+  <span
+    aria-hidden="true"
+    class="block h-[48px] w-[100px] bg-base-content"
+    style="mask: url('/logo-v.svg') center / contain no-repeat; -webkit-mask: url('/logo-v.svg') center / contain no-repeat;"
+  ></span>
 </a>

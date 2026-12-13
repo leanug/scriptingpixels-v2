@@ -1,26 +1,33 @@
 ---
 import { Icon } from "astro-icon/components";
+import Eyebrow from "../../ui/Eyebrow.astro";
 
 const industries = [
-  { title: "Industrial & Equipment", icon: "heroicons:paper-airplane" },
-  { title: "Construction & Engineering", icon: "heroicons:building-office-2" },
-  { title: "Legal & Professional", icon: "heroicons:building-library" },
-  { title: "Corporate & B2B Services", icon: "heroicons:briefcase" },
+  { title: "Roofing", icon: "heroicons:home-modern", image: "/media/industries/i-roofing.webp", imageAlt: "Roofer sealing a seam on a flat roof." },
+  { title: "Landscaping", icon: "heroicons:sparkles", image: "/media/industries/i-landscaping-3.webp", imageAlt: "Landscapers planting a garden beside a stone walkway." },
+  { title: "Construction", icon: "heroicons:wrench-screwdriver", image: "/media/industries/i-construction.webp", imageAlt: "Construction workers building a structure on site." },
+  { title: "Legal Services", icon: "heroicons:scale", image: "/media/industries/i-law.webp", imageAlt: "Judge's gavel resting on a desk in a courtroom." },
 ];
 ---
 
-<section aria-labelledby="industries-title" class="pb-12 sm:pb-16">
+<section aria-labelledby="industries-title" class="section">
   <div class="container">
-    <h2 id="industries-title" class="mb-5 text-center text-sm font-medium uppercase text-base-content/70">
-      Industries served
+    <Eyebrow icon="heroicons:building-office-2" backgroundClass="bg-base-200" text="Industries served" class="badge-outline mb-6" />
+    <h2 id="industries-title" class="section-heading mb-9 max-w-2xl">
+      Websites built around the work you do.
     </h2>
-    <div class="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
-    {industries.map(({ title, icon }) => (
-      <article class="industries-mini-card flex min-h-32 flex-col items-start gap-5 rounded-2xl bg-base-200 p-4 sm:min-h-36 sm:p-5">
-        <span data-tilt-icon class="flex size-10 items-center justify-center rounded-xl bg-base-100 text-content-base/70 transition-transform duration-200 ease-out will-change-transform">
-          <Icon name={icon} class="size-5" aria-hidden="true" />
-        </span>
-        <h3 class="max-w-48 text-sm font-medium leading-5 text-base-content sm:text-base">{title}</h3>
+    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+    {industries.map(({ title, icon, image, imageAlt }) => (
+      <article class="industries-mini-card flex flex-col gap-3">
+        <div class="relative aspect-video overflow-hidden rounded-2xl">
+          <img src={image} alt={imageAlt} loading="lazy" class="size-full object-cover" />
+          <span data-tilt-icon class="absolute left-3 top-3 flex size-10 items-center justify-center rounded-xl bg-base-100/90 text-base-content shadow-sm backdrop-blur-sm transition-transform duration-200 ease-out will-change-transform">
+            <Icon name={icon} class="size-5" aria-hidden="true" />
+          </span>
+        </div>
+        <div class="rounded-2xl bg-base-200/70 px-4 py-4 sm:px-5">
+          <h3 class="text-sm font-medium leading-5 text-base-content sm:text-lg">{title}</h3>
+        </div>
       </article>
     ))}
     </div>

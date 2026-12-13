@@ -12,7 +12,7 @@ const category = post.data.category?.label ?? "Article";
 const readTime = `${Math.max(1, Math.ceil((post.body?.trim().split(/\s+/).length ?? 0) / 200))} min read`;
 ---
 
-<article class="space-y-6 w-full p-6 bg-base-200 hover:bg-base-300 transition-colors duration-300 rounded-3xl">
+<article class="space-y-6 w-full p-6 bg-base-200 hover:bg-base-300 transition-colors duration-300 rounded-3xl border border-base-content/10">
   <a class="rounded-xl group" href={`/blog/${post.id}`} aria-label={`Read blog post: ${post.data.title}`}>
     <div class="overflow-hidden rounded-xl">
       <Image

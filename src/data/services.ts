@@ -4,7 +4,7 @@ const services = [
     duration: "2 weeks",
     icon: "heroicons:cursor-arrow-rays",
     title: "2 week landing page",
-    price: "$1,600",
+    price: "$1,400",
     description: "A focused, conversion-ready landing page designed and built in just two weeks.",
     features: [
       { text: "1 high-converting landing page", icon: "heroicons:rectangle-group" },
@@ -21,7 +21,7 @@ const services = [
     duration: "3 to 6 weeks",
     icon: "heroicons:rectangle-group",
     title: "Custom Build",
-    price: "$3,000",
+    price: "$2,100",
     description: "A fully custom website designed around your brand, your audience, and your business goals.",
     features: [
       { text: "Up to 5 custom-designed pages", icon: "heroicons:sparkles" },

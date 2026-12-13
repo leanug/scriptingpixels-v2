@@ -4,6 +4,21 @@
   themes: light --default, dark --prefersdark, lofi, cmyk, dark, black;
 }
 
+@plugin "daisyui/theme" {
+  name: light;
+  default: true;
+  --color-base-100: hsl(220 8% 96%);
+  --color-base-200: hsl(220 8% 94%);
+  --color-base-300: hsl(220 8% 92%);
+}
+
+@plugin "daisyui/theme" {
+  name: black;
+  --color-base-100: hsl(220 8% 4%);
+  --color-base-200: hsl(220 8% 6%);
+  --color-base-300: hsl(220 8% 8%);
+}
+
 @theme {
   --font-sans: var(--font-geist), sans-serif;
 }

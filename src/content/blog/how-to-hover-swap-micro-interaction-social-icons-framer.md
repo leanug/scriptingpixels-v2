@@ -11,7 +11,7 @@ category: {
 }
 tags: ["Framer", "Micro Interaction", "Social Icons"]
 published: true
-featured: true
+featured: false
 pinned: false
 ---
 

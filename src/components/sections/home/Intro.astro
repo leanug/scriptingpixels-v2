@@ -1,28 +1,80 @@
-<section class="relative pb-24 pt-12 text-center text-base-content">
+---
+import Button from "../../ui/Button.astro";
+import Eyebrow from "../../ui/Eyebrow.astro";
+---
+<section class="section relative bg-base-100 text-base-content pb-0">
   <div class="container">
-    <div class="flex flex-col items-center px-5">
-      <p class="font-mono mb-3.5 text-md">The Value of Good Design</p>
+    <div class="grid gap-4 lg:grid-cols-2">
+      <div class="flex flex-col rounded-2xl border border-base-content/10 bg-base-200/50 p-6 sm:p-8">
+        <Eyebrow icon="heroicons:globe-alt" text="Why your website matters" />
 
-      <div class="mx-auto flex w-full max-w-2xl flex-col">
-        <h2 class="section-heading text-base-content mb-4">
-          Does your website reflect the value you bring?
+        <h2 class="mb-4 text-3xl font-bold tracking-tight text-balance text-base-content sm:text-4xl">
+          Your website is your first chance to earn potential customers' trust.
         </h2>
 
-        <p class="mx-auto text-base-content/70 text-balance">
-          An outdated, generic or disconnected digital presence can undermine 
-          your brand's credibility. The right design reflects the quality of 
-          your work and gives your business the presence it deserves.
+        <p class="mb-4 leading-7 text-base-content/70">
+          It's often the first place people go to understand what you do and decide
+          whether to reach out. We bring clear messaging, thoughtful design, and solid
+          SEO together to make that next step easier.
         </p>
-      </div>
 
-      <div class="mt-10">
-        <a
-          href="#services"
-          aria-label="Scroll to services"
-          class="left-1/2 flex h-11 w-7 items-start justify-center rounded-full border border-base-content/40"
-        >
-          <span id="ball" class="mt-2 size-1.5 rounded-full bg-base-content/90"></span>
-        </a>
+        <p class="leading-7 text-base-content/70">
+          Websites should keep working long after launch. Every detail matters—from mobile usability and speed to trust and conversion—so your site can grow with your business.
+        </p>
+
+        <div class="mt-auto flex flex-wrap gap-3 pt-8">
+          <Button href="/#projects" variant="dark" icon="heroicons:arrow-up-right">
+            See portfolio
+          </Button>
+          <Button href="/#process" variant="secondary" icon="heroicons:arrow-up-right">
+            See process
+          </Button>
+        </div>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <article class="flex flex-col items-start gap-4 rounded-2xl border border-base-content/10 bg-base-200/50 p-8">
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-base-300/70 font-semibold text-base-content">1</span>
+          <div>
+            <h3 class="font-semibold text-base-content text-lg">Make your business easier to trust.</h3>
+            <p class="mt-1 text-sm leading-6 text-base-content/70">
+              Clear messaging, polished visuals, and thoughtful details help your business
+              make a strong first impression and earn visitors' confidence.
+            </p>
+          </div>
+        </article>
+
+        <article class="flex flex-col items-start gap-4 rounded-2xl border border-base-content/10 bg-base-200/50 p-8">
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-base-300/70 font-semibold text-base-content">2</span>
+          <div>
+            <h3 class="font-semibold text-base-content text-lg">Help visitors find their next step.</h3>
+            <p class="mt-1 text-sm leading-6 text-base-content/70">
+              Clear page flow, focused calls to action, and easy contact options make it
+              simpler for visitors to find what they need and get in touch.
+            </p>
+          </div>
+        </article>
+
+        <article class="flex flex-col items-start gap-4 rounded-2xl border border-base-content/10 bg-base-200/50 p-8">
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-base-300/70 font-semibold text-base-content">3</span>
+          <div>
+            <h3 class="font-semibold text-base-content text-lg text-balance">Build a stronger foundation for search.</h3>
+            <p class="mt-1 text-sm leading-6 text-base-content/70">
+              Well-structured pages and useful content help search engines understand
+              your site and help visitors find their way around.
+            </p>
+          </div>
+        </article>
+
+        <article class="flex flex-col items-start gap-4 rounded-2xl border border-base-content/10 bg-base-200/50 p-8">
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-base-300/70 font-semibold text-base-content">4</span>
+          <div>
+            <h3 class="font-semibold text-base-content text-lg text-balance">Turn website activity into useful insight.</h3>
+            <p class="mt-1 text-sm leading-6 text-base-content/70">
+              Lead, call, and form tracking shows how visitors use your site and where
+              there may be room to improve after launch.
+            </p>
+          </div>
+        </article>
       </div>
     </div>
   </div>
