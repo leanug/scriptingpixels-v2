@@ -1,0 +1,18 @@
+# Scripting Pixels
+
+> Scripting Pixels is an independent web design and development studio creating thoughtful, responsive websites for businesses and creative agencies. Projects are built with Framer, Webflow, or Astro, depending on the client's needs.
+
+## Main pages
+- [Home](https://www.scriptingpixels.com/): Studio overview and website services.
+- [Selected work](https://www.scriptingpixels.com/work/): Portfolio of design and website projects.
+- [Blog](https://www.scriptingpixels.com/blog/): Tutorials, web design examples, and development articles.
+- [Framer templates and resources](https://www.scriptingpixels.com/freebies/): Free resources and Framer templates.
+- [Contact](https://www.scriptingpixels.com/contact/): Get in touch about a project.
+
+## Featured articles
+- [12 Best Law Firm Website Designs (And What Makes Them Work)](https://www.scriptingpixels.com/blog/law-firm-website-design-examples/): Examples of law firm websites and practical design takeaways.
+- [How to Set Up Google Search Console](https://www.scriptingpixels.com/blog/how-to-set-up-google-search-console/): A guide to verifying a site and submitting its sitemap.
+
+## Site information
+- [Privacy policy](https://www.scriptingpixels.com/privacy-policy/)
+- [Terms of service](https://www.scriptingpixels.com/terms-of-service/)
