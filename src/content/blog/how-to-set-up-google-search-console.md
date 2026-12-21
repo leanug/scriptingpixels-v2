@@ -11,7 +11,7 @@
   }
   tags: ["SEO", "Google Search Console", "Astro.js", "Web Development"]
   published: true
-  featured: false
+  featured: true
   pinned: false
 ---
 
