@@ -10,7 +10,7 @@ category:
   slug: "framer"
 tags: ["Framer", "Padding", "Responsive"]
 published: true
-featured: false
+featured: true
 pinned: false
 ---
 

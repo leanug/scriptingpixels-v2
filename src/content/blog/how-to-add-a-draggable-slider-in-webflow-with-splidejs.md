@@ -11,7 +11,7 @@ category: {
 }
 tags: ["Webflow", "Splide", "Slider"]
 published: true
-featured: true
+featured: false
 pinned: false
 ---
 
