@@ -13,8 +13,6 @@ featured: true
 pinned: true
 ---
 
-# Law Firm Website Design Examples
-
 A law firm website needs to do more than look professional. It should help prospective clients understand who the firm serves, what it can help with, and how to take the next step.
 
 The examples below show different ways firms organize complex services, establish credibility, and help visitors find the right next step. Use the links to jump directly to any firm.
@@ -35,8 +33,6 @@ The examples below show different ways firms organize complex services, establis
 - [Herbert Smith Freehills Kramer](#herbert-smith-freehills-kramer)
 
 <h2 id="minter-ellison">Minter Ellison</h2>
-
-
 
 Minter Ellison is Australia’s leading independent law firm. - [Visit Minter Ellison](https://www.minterellison.com/)
 

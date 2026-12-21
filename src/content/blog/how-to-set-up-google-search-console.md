@@ -11,8 +11,8 @@
   }
   tags: ["SEO", "Google Search Console", "Astro.js", "Web Development"]
   published: true
-  featured: true
-  pinned: true
+  featured: false
+  pinned: false
 ---
 
 # How to Set Up Google Search Console for Any Website
