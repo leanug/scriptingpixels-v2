@@ -14,8 +14,6 @@ featured: true
 pinned: true
 ---
 
-# 9 Landscaping Website Examples (And What Makes Them Work)
-
 A landscaping website has one job: help people picture what you could do with their outdoor space, then make it easy to ask for a quote. The best landscaping websites do that with strong project photos, clear services, and a visible next step.
 
 I’ve collected nine landscaping website examples below, from local landscaping businesses to landscape design studios. Take a look at how each one presents its work, explains its services, and guides visitors through the page. Use the links to jump to any example.
