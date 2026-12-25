@@ -169,3 +169,9 @@ They make services and attorneys easy to find, show the credentials that build c
 Big wins deserve big visibility, too. Major acquisitions, landmark cases, and other results often appear in oversized numbers that are hard to miss.
 
 The right approach depends on the firm. A global practice may need strong filters and clear topic groupings. A specialist firm may get better results from a focused message and an obvious way to get in touch.
+
+## Want a Website Like These?
+
+Whether you're a law firm, solo attorney, or legal practice, your website should reflect the professionalism and credibility of your work.
+
+**Have a project in mind? [Get in touch](https://scriptingpixels.com/contact) and let's talk.**

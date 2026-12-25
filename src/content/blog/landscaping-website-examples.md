@@ -1,10 +1,10 @@
 ---
 authorId: leandro
 image: cover.webp
-title: "9 Landscaping Website Examples (And What Makes Them Work)"
+title: "9 Best Landscaping Websites to Inspire Your Next Project"
 description: "Explore nine landscaping website examples and see how strong visuals, clear services, and useful calls to action help turn visitors into customers."
 slug: "landscaping-website-examples"
-date: 2026-11-10
+date: 2026-12-25
 category:
   label: "Web Design"
   slug: "web-design"
